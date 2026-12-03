@@ -1,0 +1,98 @@
+{
+ "t": 1796308225775,
+ "run": "smpdei",
+ "vw": 1536,
+ "score": "5/5",
+ "wrong": 0,
+ "undos": 2,
+ "zones": {
+  "extreme-negative-tracking": "found",
+  "bounce-easing": "found",
+  "oversized-h1": "found",
+  "shape-assembled-illustration": "found",
+  "repeating-stripes-gradient": "found"
+ },
+ "ms": 69663,
+ "pins": [
+  {
+   "path": "main:2>div:1>div:1>h1:1",
+   "fx": 0.0648728207996578,
+   "fy": 0.5956738752525041,
+   "t": 6835,
+   "opts": [
+    "Letters crushed together",
+    "Diagonal stripes behind a section",
+    "Everything centred"
+   ],
+   "res": "found",
+   "label": "Letters crushed together",
+   "rule": "extreme-negative-tracking",
+   "ok": true,
+   "at": 8785
+  },
+  {
+   "path": "main:2>div:1>div:1>a:3",
+   "fx": 0.3121635189560596,
+   "fy": 0.5469666235196984,
+   "t": 11885,
+   "opts": [
+    "Bouncy hover on the button",
+    "Glowing card shadows",
+    "Everything centred"
+   ],
+   "res": "found",
+   "label": "Bouncy hover on the button",
+   "rule": "bounce-easing",
+   "ok": true,
+   "at": 15352
+  },
+  {
+   "path": "main:2>div:1>div:1>h1:1",
+   "fx": 0.49735839278534794,
+   "fy": 0.18580143889616754,
+   "t": 19453,
+   "opts": [
+    "Purple to blue gradient",
+    "Headline is far too big",
+    "Gradient text on the headline"
+   ],
+   "res": "found",
+   "label": "Headline is far too big",
+   "rule": "oversized-h1",
+   "ok": true,
+   "at": 24793
+  },
+  {
+   "path": "main:2>div:1>svg:2",
+   "fx": 0.1494436159691335,
+   "fy": 0.8793424792102296,
+   "t": 27395,
+   "opts": [
+    "Letters crushed together",
+    "Clip-art illustration made of shapes",
+    "Gradient text on the headline"
+   ],
+   "res": "found",
+   "label": "Clip-art illustration made of shapes",
+   "rule": "shape-assembled-illustration",
+   "ok": true,
+   "at": 34276
+  },
+  {
+   "path": "main:2>div:2>div:1>div:3>div:1>p:2",
+   "fx": 0.4518112512696392,
+   "fy": 0.29779377270323326,
+   "t": 61762,
+   "opts": [
+    "Clip-art illustration made of shapes",
+    "Diagonal stripes behind a section",
+    "Gradient text on the headline"
+   ],
+   "res": "found",
+   "label": "Diagonal stripes behind a section",
+   "rule": "repeating-stripes-gradient",
+   "ok": true,
+   "at": 65120
+  }
+ ]
+}
